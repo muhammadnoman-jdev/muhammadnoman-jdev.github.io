@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume | Muhammad Noman</title>
+<style>
+  @page{size:A4;margin:9mm 11mm}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Calibri,Carlito,"Segoe UI",Arial,sans-serif;color:#111;background:#e5e7eb;font-size:9.5pt;line-height:1.25}
+  .bar{max-width:210mm;margin:18px auto 0;display:flex;justify-content:space-between;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:14px}
+  .bar a{color:#0b5cad;text-decoration:none}
+  .bar button{font:600 14px system-ui,sans-serif;padding:9px 16px;border-radius:8px;border:none;background:#0f172a;color:#fff;cursor:pointer}
+  .page{max-width:210mm;margin:12px auto 30px;background:#fff;padding:13mm 14mm;box-shadow:0 6px 30px rgba(0,0,0,.12)}
+  h1{text-align:center;font-size:20pt;letter-spacing:.06em}
+  .sub{text-align:center;font-size:11.5pt;margin-top:1px}
+  .contact{text-align:center;font-size:9.6pt;margin-top:3px}
+  .contact a{color:#111;text-decoration:none}
+  h2{font-size:10.8pt;text-transform:uppercase;letter-spacing:.04em;border-bottom:1.2px solid #111;margin:7px 0 3px;padding-bottom:1px}
+  .row{display:flex;justify-content:space-between;gap:12px}
+  .b{font-weight:700}
+  .i{font-style:italic}
+  ul{margin:1px 0 3px 16px}
+  li{margin:1px 0}
+  p{margin:1px 0}
+  .skills p span{font-weight:700}
+  @media print{body{background:#fff}.bar{display:none}.page{box-shadow:none;margin:0;padding:0;max-width:none}a{color:#111}}
+  @media (max-width:700px){.page{padding:18px}.row{flex-direction:column;gap:0}}
+</style>
+</head>
+<body>
+<div class="bar"><a href="./">← Back to portfolio</a><button onclick="window.print()">Download as PDF</button></div>
+<main class="page">
+  <h1>MUHAMMAD NOMAN</h1>
+  <div class="sub">Software Engineer</div>
+  <div class="contact">Islamabad, Pakistan | <a href="mailto:shabbirnoman09@gmail.com">shabbirnoman09@gmail.com</a> | <a href="https://www.linkedin.com/in/muhammad-noman-68150b1aa/">linkedin.com/in/muhammad-noman-68150b1aa</a> | <a href="https://github.com/muhammadnoman-jdev">github.com/muhammadnoman-jdev</a></div>
+
+  <h2>Professional Summary</h2>
+  <p>Software Engineer with 6 months of full-time experience and a 3-month internship designing and building backend services in Java and Spring Boot, plus hands-on project work in AI API integration, Android and IoT systems. Experienced in REST API design, Spring Security, relational databases and microservices, and in collaborating with frontend teams. MS Information Technology student at NUST with two IEEE Xplore conference publications.</p>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><span>Languages:</span> Java, Python (NumPy, Pandas, scikit-learn), C++</p>
+    <p><span>Frameworks &amp; Libraries:</span> Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, AOP, Thymeleaf</p>
+    <p><span>Software Engineering:</span> RESTful APIs, Microservices, OOP Analysis &amp; Design, Data Structures &amp; Algorithms, Swagger/OpenAPI</p>
+    <p><span>Databases, Tools &amp; Other:</span> MySQL, Firebase, Git, Maven, JUnit, Postman, Android, IoT (ESP32), Machine Learning, Data Analysis, HTML5</p>
+  </div>
+
+  <h2>Professional Experience</h2>
+  <div class="row"><span class="b">Mahraj Technologies</span><span>Islamabad, Pakistan</span></div>
+  <div class="row"><span class="i">Associate Software Engineer</span><span>Oct 2025 – Mar 2026</span></div>
+  <ul>
+    <li>Designed and developed secure RESTful API endpoints for a Venue Booking System using Java and Spring Boot, covering authentication, authorization and core booking workflows.</li>
+    <li>Managed MySQL database integration through JPA/Hibernate and optimized query performance, reducing average API response times by ~25%.</li>
+    <li>Led the migration of 3 core modules from a monolithic architecture to microservices, improving deployment independence and team scalability.</li>
+    <li>Collaborated closely with the frontend team to deliver API integrations and documented endpoints using Swagger/OpenAPI.</li>
+  </ul>
+  <div class="row"><span class="b">Octanet Services Pvt. Ltd.</span><span>Remote</span></div>
+  <div class="row"><span class="i">Backend Developer Intern</span><span>May 2024 – Jul 2024</span></div>
+  <ul>
+    <li>Built backend logic for an ATM machine simulation covering secure transaction processing, validation and exception handling.</li>
+    <li>Debugged and refactored a Java codebase, reducing reported bugs by ~40% over the internship through modular design and clean code practices.</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <p><span class="b">AI Cover Letter Generator</span> | Java, Spring Boot, Spring Security, Spring Data JPA, Thymeleaf, OpenRouter AI API, MySQL</p>
+  <ul>
+    <li>Built a full-stack AI-powered web application that generates tailored professional cover letters through the OpenRouter AI API, with custom prompt engineering and resilient response parsing.</li>
+    <li>Implemented BCrypt authentication, email verification with token expiry, a password reset flow, PDF generation with iText and per-user data isolation through the Spring Security context.</li>
+    <li>Extended the same AI integration with a Resume Summary Generator and an Interview Questions Generator. <a href="https://github.com/muhammadnoman-jdev/ai-cover-letter-generator">github.com/muhammadnoman-jdev/ai-cover-letter-generator</a></li>
+  </ul>
+  <p><span class="b">IoT Sleep Apnea Detection System (FYP, Runner-up)</span> | Java, Android Studio, Firebase, C++, ESP32, IoT</p>
+  <ul>
+    <li>Engineered a multimodal wearable health-monitoring system using MAX30102 (SpO2) and MPU6050 (posture) sensors with an ESP32 microcontroller for real-time physiological data acquisition.</li>
+    <li>Built a companion Android application for live visualization of heart rate, SpO2 and posture data synced through Firebase.</li>
+    <li>Work resulted in two IEEE Xplore conference publications.</li>
+  </ul>
+
+  <h2>Publications (IEEE Xplore)</h2>
+  <ul>
+    <li>“Smart Wearable Positional Therapy Instrument with Integrated Posture and Physiological Monitoring for Obstructive Sleep Apnea Management,” IICT 2026, Jamshoro (co-author).</li>
+    <li>“Low-Cost IoT-Integrated Wearable Platform for Home-Based Sleep Apnea Screening and Posture Analysis,” IICT 2026, Jamshoro (co-author).</li>
+  </ul>
+
+  <h2>Education</h2>
+  <div class="row"><span class="b">National University of Sciences and Technology (NUST), SEECS</span><span>Islamabad, Pakistan</span></div>
+  <div class="row"><span>M.S. Information Technology | CGPA: 3.38/4.00 | Fully funded Merit Scholarship</span><span>Sep 2024 – Mar 2027 (expected)</span></div>
+  <p>Thesis: Explainable AI-Based Intrusion Detection for IoT Networks Using Lightweight Transformer Models</p>
+  <p>Coursework: Machine Learning, Advanced Database Concepts, DSA, OOP Analysis &amp; Design, Computer Networks, Advanced Python</p>
+  <div class="row" style="margin-top:4px"><span class="b">Mehran University of Engineering and Technology (MUET)</span><span>Jamshoro, Pakistan</span></div>
+  <div class="row"><span>B.E. Electronics Engineering (IT)</span><span>Oct 2019 – Nov 2023</span></div>
+
+  <h2>Achievements &amp; Awards</h2>
+  <p>NUST fully funded Merit Scholarship | FYP Exhibition Runner-up (2023) | Google Cloud Seekho Challenge: 18 quests (2020)</p>
+</main>
+</body>
+</html>
