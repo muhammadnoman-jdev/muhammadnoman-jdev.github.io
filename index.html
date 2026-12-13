@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Noman | Software Engineer & AI Researcher</title>
+<meta name="description" content="Muhammad Noman: Java and Spring Boot backend engineer, MS Information Technology candidate at NUST (SEECS), and IEEE-published researcher in IoT and explainable AI. Based in Islamabad, Pakistan.">
+<meta property="og:title" content="Muhammad Noman | Software Engineer & AI Researcher">
+<meta property="og:description" content="Java and Spring Boot backend engineer, MS IT candidate at NUST, IEEE-published researcher in IoT and explainable AI.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%2338bdf8'%3EMN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b1120; --bg2:#0f172a; --card:#111a2e; --line:#1e293b;
+    --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --accent2:#818cf8;
+    --radius:16px; --max:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,17,32,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-weight:800;color:var(--text);letter-spacing:-.02em}
+  .brand span{color:var(--accent)}
+  .links{display:flex;gap:26px;font-size:.92rem}
+  .links a{color:var(--muted)}
+  .links a:hover{color:var(--text);text-decoration:none}
+  @media (max-width:760px){.links{display:none}}
+
+  /* hero */
+  header.hero{position:relative;overflow:hidden;padding:110px 0 90px}
+  header.hero::before{content:"";position:absolute;inset:-40% -20% auto auto;width:700px;height:700px;background:radial-gradient(circle,rgba(56,189,248,.16),transparent 62%);pointer-events:none}
+  header.hero::after{content:"";position:absolute;inset:auto auto -50% -15%;width:600px;height:600px;background:radial-gradient(circle,rgba(129,140,248,.13),transparent 62%);pointer-events:none}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr}.avatar{display:none}}
+  .eyebrow{color:var(--accent);font-size:.9rem;margin-bottom:18px}
+  h1{font-size:clamp(2.4rem,5.5vw,3.9rem);line-height:1.08;letter-spacing:-.035em;font-weight:800}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{margin-top:22px;max-width:640px;color:var(--muted);font-size:1.12rem}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:600;font-size:.95rem;border:1px solid var(--line);color:var(--text);background:var(--card);transition:transform .15s,border-color .15s}
+  .btn:hover{text-decoration:none;transform:translateY(-2px);border-color:#334155}
+  .btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#0b1120;border:none}
+  .btn svg{width:18px;height:18px}
+  .avatar{width:220px;height:220px;border-radius:50%;display:grid;place-items:center;font-size:4.2rem;font-weight:800;letter-spacing:-.04em;color:var(--text);
+    background:radial-gradient(circle at 30% 25%,#1e3a5f,#0f172a 70%);border:1px solid #23324d;box-shadow:0 0 0 10px rgba(56,189,248,.05),0 30px 80px rgba(0,0,0,.45)}
+  .avatar span{background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stats{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:64px}
+  @media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:rgba(17,26,46,.7);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+  .stat b{display:block;font-size:1.45rem;letter-spacing:-.02em}
+  .stat small{color:var(--muted);font-size:.85rem}
+
+  /* sections */
+  section{padding:84px 0;border-top:1px solid var(--line)}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:36px}
+  .sec-head .num{color:var(--accent);font-size:.9rem}
+  h2{font-size:clamp(1.6rem,3vw,2.1rem);letter-spacing:-.025em}
+  h3{font-size:1.15rem;letter-spacing:-.01em}
+  .muted{color:var(--muted)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media (max-width:860px){.grid2{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:border-color .2s,transform .2s}
+  .card:hover{border-color:#2b3a55}
+  ul.pts{list-style:none;margin-top:14px}
+  ul.pts li{position:relative;padding-left:20px;margin:8px 0;color:#cbd5e1}
+  ul.pts li::before{content:"";position:absolute;left:2px;top:.68em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .tag{font-family:"JetBrains Mono",monospace;font-size:.76rem;padding:5px 10px;border-radius:999px;background:rgba(56,189,248,.08);color:#7dd3fc;border:1px solid rgba(56,189,248,.18)}
+
+  /* about */
+  .about p+p{margin-top:14px}
+  .about p{color:#cbd5e1;font-size:1.04rem}
+  .focus{display:grid;gap:14px}
+  .focus .card{padding:20px 22px}
+  .focus h3{font-size:1rem;margin-bottom:4px}
+
+  /* timeline */
+  .tl{position:relative;padding-left:28px}
+  .tl::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--accent2),transparent)}
+  .tl-item{position:relative;margin-bottom:26px}
+  .tl-item::before{content:"";position:absolute;left:-28px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+  .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .when{font-family:"JetBrains Mono",monospace;font-size:.82rem;color:var(--muted)}
+  .org{color:var(--accent);font-weight:600;font-size:.95rem}
+
+  /* projects */
+  .proj h3{font-size:1.25rem}
+  .badge{display:inline-block;font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(129,140,248,.14);color:#a5b4fc;margin-bottom:12px}
+  .proj .more{margin-top:18px;display:inline-flex;gap:6px;font-weight:600;font-size:.92rem}
+
+  /* research */
+  .pub{display:flex;gap:18px;align-items:flex-start}
+  .pub .idx{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:700;background:rgba(56,189,248,.1);color:var(--accent)}
+  .pub h3{font-size:1.02rem;line-height:1.45}
+  .pub p{font-size:.9rem;margin-top:6px}
+  .thesis{background:linear-gradient(135deg,rgba(56,189,248,.08),rgba(129,140,248,.08));border:1px solid #24375a}
+
+  /* skills */
+  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media (max-width:860px){.skills{grid-template-columns:1fr}}
+
+  /* contact */
+  .contact{text-align:center;padding:96px 0}
+  .contact p{max-width:620px;margin:16px auto 0;color:var(--muted);font-size:1.05rem}
+  .contact .cta{justify-content:center}
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.85rem;text-align:center}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Muhammad Noman<span>.</span></a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow mono">Hi, I'm</p>
+        <h1>Muhammad Noman.<br><span class="grad">Backend engineer &amp; AI researcher.</span></h1>
+        <p class="lead">I build secure, well-structured backend services with Java and Spring Boot, and I research explainable, lightweight Transformer models for IoT security as an MS Information Technology candidate at NUST (SEECS), Islamabad.</p>
+        <div class="cta">
+          <a class="btn primary" href="resume.html" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            View resume
+          </a>
+          <a class="btn" href="https://github.com/muhammadnoman-jdev" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            GitHub
+          </a>
+          <a class="btn" href="https://www.linkedin.com/in/muhammad-noman-68150b1aa/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+      <div class="avatar" aria-hidden="true"><span>MN</span></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>Java · Spring Boot</b><small>Backend engineering</small></div>
+      <div class="stat"><b>2 IEEE papers</b><small>IEEE Xplore, 2026</small></div>
+      <div class="stat"><b>MS IT, NUST</b><small>Fully funded merit scholar</small></div>
+      <div class="stat"><b>Islamabad</b><small>Pakistan · open to remote</small></div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head"><span class="num mono">01</span><h2>About me</h2></div>
+    <div class="grid2">
+      <div class="about reveal">
+        <p>I'm a software engineer from Islamabad with professional experience designing REST APIs, securing them with Spring Security, and working with relational databases through JPA and Hibernate. At Mahraj Technologies I built the backend for a venue booking system and helped move core modules from a monolith to microservices.</p>
+        <p>Alongside industry work, I'm completing an MS in Information Technology at NUST (SEECS) on a fully funded merit scholarship. My thesis explores explainable, lightweight Transformer models for intrusion detection in IoT networks, and my undergraduate work on wearable sleep apnea monitoring led to two IEEE Xplore conference papers.</p>
+        <p>I enjoy work that sits where clean backend engineering meets applied machine learning, and I'm equally interested in teaching and research roles in Computer Science and IT.</p>
+      </div>
+      <div class="focus reveal">
+        <div class="card"><h3>Backend engineering</h3><p class="muted">Java, Spring Boot, Spring Security, REST APIs, microservices, MySQL with JPA/Hibernate.</p></div>
+        <div class="card"><h3>AI and machine learning</h3><p class="muted">Python (NumPy, Pandas, scikit-learn), LLM API integration and prompt engineering, explainable AI.</p></div>
+        <div class="card"><h3>IoT and research</h3><p class="muted">ESP32-based wearable systems, IoT security, and peer-reviewed publications on IEEE Xplore.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head"><span class="num mono">02</span><h2>Experience</h2></div>
+    <div class="tl">
+      <div class="tl-item reveal">
+        <div class="card">
+          <div class="row"><h3>Associate Software Engineer</h3><span class="when">Oct 2025 – Mar 2026</span></div>
+          <div class="row"><span class="org">Mahraj Technologies</span><span class="when">Islamabad, Pakistan</span></div>
+          <ul class="pts">
+            <li>Designed and developed secure RESTful API endpoints for a Venue Booking System using Java and Spring Boot, covering authentication, authorization and core booking workflows.</li>
+            <li>Managed MySQL integration through JPA/Hibernate and optimized query performance, reducing average API response times by about 25%.</li>
+            <li>Led the migration of 3 core modules from a monolithic architecture to microservices, improving deployment independence and team scalability.</li>
+            <li>Worked closely with the frontend team on API integrations and documented endpoints with Swagger/OpenAPI.</li>
+          </ul>
+          <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">MySQL</span><span class="tag">JPA/Hibernate</span><span class="tag">Microservices</span><span class="tag">Swagger</span></div>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="card">
+          <div class="row"><h3>Backend Developer Intern</h3><span class="when">May 2024 – Jul 2024</span></div>
+          <div class="row"><span class="org">Octanet Services Pvt. Ltd.</span><span class="when">Remote</span></div>
+          <ul class="pts">
+            <li>Built backend logic for an ATM machine simulation covering secure transaction processing, validation and exception handling.</li>
+            <li>Debugged and refactored a Java codebase, reducing reported bugs by about 40% over the internship through modular design and clean code practices.</li>
+          </ul>
+          <div class="tags"><span class="tag">Java</span><span class="tag">OOP</span><span class="tag">Exception handling</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head"><span class="num mono">03</span><h2>Featured projects</h2></div>
+    <div class="grid2">
+      <article class="card proj reveal">
+        <span class="badge">Full-stack · AI</span>
+        <h3>AI Cover Letter Generator</h3>
+        <p class="muted" style="margin-top:8px">A web application that generates tailored professional cover letters through the OpenRouter AI API.</p>
+        <ul class="pts">
+          <li>Custom prompt engineering with resilient parsing of model responses.</li>
+          <li>BCrypt authentication, email verification with token expiry and a password reset flow.</li>
+          <li>PDF export with iText and per-user data isolation through the Spring Security context.</li>
+          <li>Also includes a Resume Summary Generator and an Interview Questions Generator.</li>
+        </ul>
+        <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">Spring Data JPA</span><span class="tag">Thymeleaf</span><span class="tag">OpenRouter API</span><span class="tag">MySQL</span></div>
+        <a class="more" href="https://github.com/muhammadnoman-jdev/ai-cover-letter-generator" target="_blank" rel="noopener">View on GitHub →</a>
+      </article>
+      <article class="card proj reveal">
+        <span class="badge">IoT · Health · Final Year Project</span>
+        <h3>IoT Sleep Apnea Detection System</h3>
+        <p class="muted" style="margin-top:8px">A multimodal wearable that monitors sleep posture and physiological signals in real time. Runner-up at the MUET FYP Exhibition 2023.</p>
+        <ul class="pts">
+          <li>MAX30102 (SpO2 and heart rate) and MPU6050 (posture) sensors on an ESP32 microcontroller.</li>
+          <li>Companion Android app for live visualization of heart rate, SpO2 and posture, synced through Firebase.</li>
+          <li>The work led to two IEEE Xplore conference publications.</li>
+        </ul>
+        <div class="tags"><span class="tag">ESP32</span><span class="tag">C++</span><span class="tag">Android</span><span class="tag">Java</span><span class="tag">Firebase</span><span class="tag">IoT</span></div>
+        <a class="more" href="#research">Read the papers →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <div class="sec-head"><span class="num mono">04</span><h2>Research &amp; publications</h2></div>
+    <div class="card thesis reveal" style="margin-bottom:22px">
+      <span class="badge">MS thesis · in progress</span>
+      <h3>Explainable AI-Based Intrusion Detection for IoT Networks Using Lightweight Transformer Models</h3>
+      <p class="muted" style="margin-top:8px">SEECS, NUST. Investigating Transformer models compact enough for resource-constrained IoT settings, paired with explainability so that security analysts can understand why traffic is flagged.</p>
+      <div class="tags"><span class="tag">Lightweight Transformers</span><span class="tag">IoT security</span><span class="tag">Intrusion detection</span><span class="tag">Explainable AI</span></div>
+    </div>
+    <div class="grid2">
+      <div class="card pub reveal">
+        <div class="idx">1</div>
+        <div>
+          <h3><a href="https://ieeexplore.ieee.org/document/11468508" target="_blank" rel="noopener">Smart Wearable Positional Therapy Instrument with Integrated Posture and Physiological Monitoring for Obstructive Sleep Apnea Management</a></h3>
+          <p class="muted">H. Amjad, <b style="color:var(--text)">M. Noman</b>, A. A. Patoli, I. Nawaz. 2026 1st International Conference on Innovations in Information and Communication Technologies (IICT), Jamshoro, Pakistan. IEEE Xplore.</p>
+        </div>
+      </div>
+      <div class="card pub reveal">
+        <div class="idx">2</div>
+        <div>
+          <h3><a href="https://ieeexplore.ieee.org/document/11468476" target="_blank" rel="noopener">Low-Cost IoT-Integrated Wearable Platform for Home-Based Sleep Apnea Screening and Posture Analysis</a></h3>
+          <p class="muted">H. Amjad, <b style="color:var(--text)">M. Noman</b>, D. Memon, A. Jan. 2026 1st International Conference on Innovations in Information and Communication Technologies (IICT), Jamshoro, Pakistan. IEEE Xplore.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head"><span class="num mono">05</span><h2>Education &amp; awards</h2></div>
+    <div class="grid2">
+      <div class="card reveal">
+        <div class="row"><h3>M.S. Information Technology</h3><span class="when">Sep 2024 – Mar 2027 (expected)</span></div>
+        <div class="org" style="margin-top:2px">National University of Sciences and Technology (NUST), SEECS</div>
+        <ul class="pts">
+          <li>CGPA 3.38 / 4.00, fully funded merit scholarship.</li>
+          <li>Coursework completed; thesis research underway.</li>
+          <li>Coursework: Machine Learning, Advanced Database Concepts, Data Structures &amp; Algorithms, OOP Analysis &amp; Design, Computer Networks, Python Advanced Programming.</li>
+        </ul>
+      </div>
+      <div class="card reveal">
+        <div class="row"><h3>B.E. Electronics Engineering (IT)</h3><span class="when">Oct 2019 – Nov 2023</span></div>
+        <div class="org" style="margin-top:2px">Mehran University of Engineering and Technology (MUET), Jamshoro</div>
+        <ul class="pts">
+          <li>Final year project: IoT Sleep Apnea Detection System, Runner-up at the FYP Exhibition 2023.</li>
+        </ul>
+        <h3 style="margin-top:22px">Honors</h3>
+        <ul class="pts">
+          <li>NUST fully funded Merit Scholarship (MS)</li>
+          <li>FYP Exhibition Runner-up, MUET (2023)</li>
+          <li>Google Cloud Seekho Challenge, 18 quests (2020)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head"><span class="num mono">06</span><h2>Skills</h2></div>
+    <div class="skills">
+      <div class="card reveal">
+        <h3>Backend</h3>
+        <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring MVC</span><span class="tag">Spring Security</span><span class="tag">Spring Data JPA</span><span class="tag">Hibernate</span><span class="tag">AOP</span><span class="tag">RESTful APIs</span><span class="tag">Microservices</span><span class="tag">Swagger/OpenAPI</span><span class="tag">Thymeleaf</span></div>
+      </div>
+      <div class="card reveal">
+        <h3>AI, data &amp; languages</h3>
+        <div class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">scikit-learn</span><span class="tag">Machine Learning</span><span class="tag">Data Analysis</span><span class="tag">LLM APIs</span><span class="tag">Prompt engineering</span><span class="tag">C++</span><span class="tag">SQL</span></div>
+      </div>
+      <div class="card reveal">
+        <h3>Data, tools &amp; IoT</h3>
+        <div class="tags"><span class="tag">MySQL</span><span class="tag">Firebase</span><span class="tag">Git</span><span class="tag">Maven</span><span class="tag">JUnit</span><span class="tag">Postman</span><span class="tag">Android</span><span class="tag">ESP32</span><span class="tag">HTML5</span><span class="tag">Bootstrap</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="eyebrow mono">07 · What's next</p>
+    <h2 style="font-size:clamp(2rem,4vw,2.8rem)">Let's work together</h2>
+    <p>I'm open to backend and software engineering roles, AI/ML engineering roles, and Lecturer, Lab Engineer or Research Assistant positions, in Islamabad and Rawalpindi or remote from Pakistan.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:shabbirnoman09@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        shabbirnoman09@gmail.com
+      </a>
+      <a class="btn" href="https://www.linkedin.com/in/muhammad-noman-68150b1aa/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="resume.html" target="_blank" rel="noopener">Resume</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© <span id="yr">2026</span> Muhammad Noman · Islamabad, Pakistan</div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
